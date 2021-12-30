@@ -35,6 +35,7 @@ https://github.com/alibaba/nacos/releases/tag/1.4.1
 修改console模块中的application.properties配置文件
 
 代码如下（示例）：
+
 `
 #*************** postgresql数据库的支持 ***************#
 spring.datasource.platform=postgresql
