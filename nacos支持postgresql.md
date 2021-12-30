@@ -1,5 +1,5 @@
 
-`**项目使用 Nacos 作为注册中心和配置中心，要求使用 PostgreSQL，Nacos 官方仅支持 MySQL，需要对源码进行修改。**`
+**项目使用 Nacos 作为注册中心和配置中心，要求使用 PostgreSQL，Nacos 官方仅支持 MySQL，需要对源码进行修改。**
 
 一、拉取源码
 到nacos官网拉取对应版本的源码，我这里使用的1.4.1版本
@@ -10,13 +10,13 @@ https://github.com/alibaba/nacos/releases/tag/1.4.1
 
 代码如下（示例）：
 
-`
+
 spring.datasource.platform=postgresql
 db.num=1
 db.url.0=jdbc:postgresql://127.0.0.1:5432/nacos_config
 db.user.0=postgres
 db.password.0=postgres
-`
+
 
 三、引入postgre驱动
 1.修改pom,找到模块中依赖mysql删除并添加postgresql
